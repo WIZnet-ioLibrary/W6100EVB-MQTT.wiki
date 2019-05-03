@@ -32,7 +32,6 @@ In case of used to TrueSTUDIO, It is the same as HTTP Server example.
 
   - Windows 10 <br>
   - [Hercules](https://www.hw-group.com/software/hercules-setup-utility) <br>
-  - [ScriptCommunicator](https://sourceforge.net/projects/scriptcommunicator/) <br>
 
 * Demo Result <br>
   - Power On and push Reset button to start Program<br>
