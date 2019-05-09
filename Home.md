@@ -14,6 +14,8 @@ Welcome to the W6100EVB-MQTT wiki!
 Common to Any MCU, Easy to Add-on. Internet Offload co-Processor, HW TCP/IP chip,
 best fits for low-end Non-OS devices connecting to Ethernet for the Internet of Things. These will be updated continuously.
 
+This is MQTT Example that connecting to test.mosquitto.org via IPv6 and subscribing topic of W6100.
+
 ## Hardware Environment
 * W6100EVB
   - connecting Micro usb.
